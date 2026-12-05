@@ -3,7 +3,7 @@ return {
   build = ":TSUpdate",
   event = {"BufReadPre", "BufNewFile"},
 
-  config = function ()
+  configs = function ()
     require("nvim-treesitter").install({
         "bash",
         "go",
