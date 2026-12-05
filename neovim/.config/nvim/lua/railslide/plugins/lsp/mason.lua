@@ -11,7 +11,7 @@ return {
     require('mason-lspconfig').setup({
       ensure_installed = {
         'lua_ls',
-        'pyright',
+        'basedpyright',
         'gopls',
       },
       automatic_enable = false

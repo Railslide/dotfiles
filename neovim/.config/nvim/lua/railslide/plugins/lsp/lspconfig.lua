@@ -49,7 +49,7 @@ return {
     -- Servers not needing any special settings
     local servers = {
       'gopls',
-      'pyright',
+      'basedpyright',
       'rust_analyzer',
       'ts_ls',
     }
